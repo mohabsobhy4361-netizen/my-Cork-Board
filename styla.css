@@ -183,3 +183,13 @@ transform: translate(-10% , -210%);
     font-family: 'Courier New', Courier, monospace;
 }
 
+@media (max-width: 600px) {
+  body {
+    zoom: 0.6;
+    min-height: 166.67vh;
+  }
+  .cork_board{
+    width: 75%;
+
+  }
+}
